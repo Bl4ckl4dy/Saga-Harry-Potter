@@ -1,0 +1,84 @@
+{
+  "name": "HARRY POTTER",
+  "author": "🅰️🅵1🅲🅸🅾️🅽🅰️🅳🅾️🆂",
+  "url": "https://af1c1onados.vercel.app/saga.HARRY.POTTER.w3u",
+  "image": "https://pics.filmaffinity.com/harry_potter_and_the_sorcerer_s_stone-154820574-mmed.jpg",
+  "telegram": "@yIsus_mEx",
+  "info": "by Virgin Mary",
+  "stations": 
+    [
+        {
+        "name": "Harry Potter y La Piedra Filosofal",
+        "info": "[Español][2001]",
+        "image": "https://pics.filmaffinity.com/harry_potter_and_the_sorcerer_s_stone-154820574-mmed.jpg",
+        "url": "https://byseraguci.com/d/j6zlwi6vf8ut/harry-potter-y-la-piedra-filosofal",
+        "isHost": "true",
+        "online": "true",
+        "userAgent": "PlusMediaPlayer/0.0.9"
+        },
+        {
+        "name": "Harry Potter y La Cámara Secreta",
+        "info": "[Español][2002]",
+        "image": "https://pics.filmaffinity.com/harry_potter_and_the_chamber_of_secrets_harry_potter_2-420538488-mmed.jpg",
+        "url": "https://byseraguci.com/d/ywimu92yk185/harry-potter-y-la-c%C3%A1mara-secreta",
+        "isHost": "true",
+        "online": "true",
+        "userAgent": "PlusMediaPlayer/0.0.9"
+        },
+        {
+        "name": "Harry Potter y El Prisionero de Azkaban",
+        "info": "[Español][2004]",
+        "image": "https://pics.filmaffinity.com/Harry_Potter_y_el_prisionero_de_Azkaban-240791915-large.jpg",
+        "url": "https://byseraguci.com/d/k8b3zhkzlnb2/harry-potter-y-el-prisionero-de-azkaban",
+        "isHost": "true",
+        "online": "true",
+        "userAgent": "PlusMediaPlayer/0.0.9"
+        },
+        {
+        "name": "Harry Potter y El Cáliz de Fuego",
+        "info": "[Español][2005]",
+        "image": "https://pics.filmaffinity.com/harry_potter_and_the_goblet_of_fire_harry_potter_4-612673227-mmed.jpg",
+        "url": "https://byseraguci.com/d/p8bwtgj75puh/harry-potter-y-el-c%C3%A1liz-de-fuego",
+        "isHost": "true",
+        "online": "true",
+        "userAgent": "PlusMediaPlayer/0.0.9"
+        },
+        {
+        "name": "Harry Potter y La Orden del Fénix",
+        "info": "[Español][2007]",
+        "image": "https://pics.filmaffinity.com/harry_potter_and_the_order_of_the_phoenix_harry_potter_5-448254831-mmed.jpg",
+        "url": "https://byseraguci.com/d/da6cuxh30xyr/harry-potter-y-la-orden-del-f%C3%A9nix",
+        "isHost": "true",
+        "online": "true",
+        "userAgent": "PlusMediaPlayer/0.0.9"
+        },
+        {
+        "name": "Harry Potter y El Misterio del Príncipe",
+        "info": "[Español][2009]",
+        "image": "https://pics.filmaffinity.com/harry_potter_and_the_half_blood_prince_harry_potter_6-140623436-mmed.jpg",
+        "url": "https://byseraguci.com/d/5diagn9m7jj6/harry-potter-y-el-misterio-del-pr%C3%ADncipe",
+        "isHost": "true",
+        "online": "true",
+        "userAgent": "PlusMediaPlayer/0.0.9"
+        },
+        {
+        "name": "Harry Potter y Las Reliquias de la Muerte (parte 1)",
+        "info": "[Español][2010]",
+        "image": "https://pics.filmaffinity.com/harry_potter_and_the_deathly_hallows_part_i-158932179-large.jpg",
+        "url": "https://byseraguci.com/d/6wh5l0c43mr9/harry-potter-y-las-reliquias-de-la-muerte-parte-i",
+        "isHost": "true",
+        "online": "true",
+        "userAgent": "PlusMediaPlayer/0.0.9"
+        },
+        {
+        "name": "Harry Potter y Las Reliquias de la Muerte (parte 2)",
+        "info": "[Español][2011]",
+        "image": "https://pics.filmaffinity.com/harry_potter_and_the_deathly_hallows_part_ii-477385286-mmed.jpg",
+        "url": "https://byseraguci.com/d/nsgicpue7y9e/harry-potter-y-las-reliquias-de-la-muerte-parte-ii",
+        "isHost": "true",
+        "online": "true",
+        "userAgent": "PlusMediaPlayer/0.0.9"
+        }
+    ]
+
+}
